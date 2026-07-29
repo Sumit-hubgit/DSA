@@ -2,18 +2,23 @@ import java.util.*;
 
 public class Main {
     public static void main(String[] args) {
-       int[]arr= {-2, 2, 4, 4, 4, 4, 5, 5};
-       int count=0;
-
-       for(int i=0;i<arr.length-1;i++){
-           if(arr[i]==arr[i+1]){
-               arr[i]=-1;
-           }
-           else{
-               count++;
-           }
-       }
-        System.out.println(Arrays.toString(arr));
-        System.out.println(count+1);
+        String s = "1001001000011";
+        int n = s.length();
+        int[]left = new int [n];
+        char[]right = new char[n];
+        int i=0,count=0;
+        while(i<n){
+            char ch = s.charAt(i);
+            if(ch=='1'){
+                left[i]=-1;
+                count =0;
+            }
+            else{
+                count++;
+                left[i]=(count);
+            }
+            i++;
+        }
+        System.out.println(Arrays.toString(left));
     }
 }
