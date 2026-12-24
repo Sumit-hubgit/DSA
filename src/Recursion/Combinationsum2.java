@@ -4,7 +4,11 @@
 //import java.util.Set;
 //
 //public class Combinationsum2 {
-//    static Set<ArrayList<Integer>> list = new ArrayList<>();
+//    static Set<ArrayList<Integer>> list;
+//
+//    static {
+//        list = new ArrayList<>();
+//    }
 //
 //    public static void fun(int[] arr, ArrayList<Integer> temp, int ind, int n, int sum) {
 //        if (sum == 0) {
